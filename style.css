@@ -260,6 +260,293 @@ ul li a:hover{
    .icons ion-icon:hover{
     color:aqua;
    }
+   
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+
+    .main {
+        width: 100%;
+        min-height: 100vh;
+        height: auto;
+        padding-bottom: 40px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+        width: 94%;
+        height: auto;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .icon {
+        width: 150px;
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .menu {
+        width: auto;
+        height: auto;
+    }
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    ul li {
+        margin-left: 15px;
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+    /* SEARCH BAR */
+
+    .search {
+        width: 100%;
+        margin: 10px 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .srch {
+        width: 220px;
+        box-sizing: border-box;
+    }
+
+    /* MAIN CONTENT */
+
+    .content {
+        width: 92%;
+        margin: 40px auto;
+        box-sizing: border-box;
+        padding-right: 280px;
+        min-height: 430px;
+    }
+
+    .content h1 {
+        font-size: 38px;
+        padding-left: 10px;
+        margin-top: 30px;
+        letter-spacing: 1px;
+    }
+
+    .content span {
+        font-size: 44px;
+    }
+
+    .content .par {
+        padding-left: 10px;
+        font-size: 14px;
+        line-height: 25px;
+    }
+
+    .content .cn {
+        margin-left: 10px;
+    }
+
+    /* LOGIN FORM */
+
+    .form {
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: auto;
+        width: 250px;
+        box-sizing: border-box;
+    }
+
+    .form input,
+    .btnn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+/* TABLET PORTRAIT / NARROW TABLETS */
+
+@media screen and (min-width: 769px) and (max-width: 900px) {
+
+    .content {
+        padding-right: 0;
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .content h1 {
+        padding: 0;
+        font-size: 36px;
+    }
+
+    .content .par {
+        padding: 15px 0;
+    }
+
+    .content .cn {
+        margin: 10px 0 25px;
+    }
+
+    .form {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 20px auto;
+    }
+}
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .main {
+        min-height: 100vh;
+        height: auto;
+        padding-bottom: 40px;
+        background-position: center;
+    }
+
+    .navbar {
+        width: 95%;
+        height: auto;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .icon {
+        width: 100%;
+        height: 65px;
+        float: none;
+        text-align: center;
+    }
+
+    .logo {
+        float: none;
+        padding: 0;
+        margin-top: 15px;
+    }
+
+    .menu {
+        width: 100%;
+        height: auto;
+        float: none;
+    }
+
+    ul {
+        float: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    ul li {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .search {
+        width: 100%;
+        float: none;
+        margin: 10px 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .srch {
+        width: 60%;
+        float: none;
+        box-sizing: border-box;
+    }
+
+    .btn {
+        width: 25%;
+        margin-top: 13px;
+    }
+
+    .content {
+        width: 90%;
+        margin: 30px auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .content h1 {
+        font-size: 32px;
+        padding: 0;
+        margin-top: 25px;
+    }
+
+    .content span {
+        font-size: 36px;
+    }
+
+    .content .par {
+        padding: 15px 0;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .content .cn {
+        margin: 10px 0 25px;
+    }
+
+    .form {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        margin: 20px auto;
+        width: 250px;
+        box-sizing: border-box;
+    }
+}
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media screen and (max-width: 380px) {
+
+    .content h1 {
+        font-size: 27px;
+    }
+
+    .content span {
+        font-size: 30px;
+    }
+
+    ul li {
+        font-size: 11px;
+    }
+
+    .form {
+        width: 90%;
+    }
+}
 
 
 
